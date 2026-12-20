@@ -1,0 +1,3 @@
+Imported AdamW from torch.optim, because the installed transformers no longer provides it.
+Replaced 4 tokenizer.encode_plus(...) calls with tokenizer(...), because the installed transformers removed encode_plus.
+Replaced 4 pad_to_max_length=True arguments with padding="max_length" (removed in the installed transformers).

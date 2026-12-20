@@ -1,0 +1,2 @@
+quick test (politifact, 1 run, 1 epoch): 2.6 min
+full run (politifact, 10 runs): 97.7 min

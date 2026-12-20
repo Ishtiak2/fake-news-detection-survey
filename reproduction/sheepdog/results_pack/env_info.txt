@@ -1,0 +1,8 @@
+Date: 2026-12-20T04:46:08
+GPU: Tesla T4, 15360 MiB
+Python: 3.13.18
+torch: 2.14.1+cu130
+transformers: 5.24.1
+numpy: 2.4.6
+sklearn: 1.6.1
+pandas: 2.2.3

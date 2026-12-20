@@ -1,0 +1,3 @@
+Test set,Paper acc %,Your acc %,Paper F1 %,Your F1 %,Acc gap (you - paper)
+politifact Original,88.4,87.6,88.4,87.5,-0.8
+politifact Adversarial A,81.1,80.0,81.0,79.8,-1.1
