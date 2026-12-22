@@ -1,2 +1,19 @@
-# fake-news-detection-survey
-ML Survey Project: fake news and misinformation detection
+# Fake news and misinformation detection: ML survey project
+
+Team 3 survey project for the course *Machine Learning Survey Project* (domain: fake news and misinformation detection).
+Team: Ishtiak Rahman and Omor Sultan.
+
+## What is in this repository
+
+- `reproduction/`: our reproductions of published papers, each in its own folder with a notebook, logs, results and a `NOTES.md`.
+
+## Reproductions
+
+| Paper | Status | Notes |
+|---|---|---|
+| SheepDog (Wu, Guo, Hooi, KDD 2024): robust fake news detection against LLM-empowered style attacks | Done: PolitiFact, 10 runs; accuracy 87.6% (original) and 80.0% (adversarial A) vs the paper's 88.4% and 81.1% | [`reproduction/sheepdog/NOTES.md`](reproduction/sheepdog/NOTES.md) |
+| Second reproduction | In progress | |
+
+## How the reproductions are run
+
+Each reproduction is a Google Colab notebook that clones the authors' code, records the environment, applies any compatibility fixes, runs the experiment and compares the results with the paper. Model checkpoints and large data files are not committed.

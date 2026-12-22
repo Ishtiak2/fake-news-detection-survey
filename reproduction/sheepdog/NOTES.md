@@ -12,7 +12,7 @@
 - Model and settings as in the authors' `train.sh`: RoBERTa-base, maximum length 512, batch size 4, 5 epochs per run.
 - Test sets: the **original** test set and **adversarial test set A** (style attack), the two sets the script evaluates.
 - The LLM-generated reframings and veracity attributions come precomputed in the repo, so no LLM API was called.
-- **10 runs** (seeds 0 to 9), the same number as the paper. A preliminary 5-run experiment was done first.
+- **10 runs** (seeds 0 to 9), the same number as the paper.
 
 ## Environment
 
@@ -51,10 +51,6 @@ Per-run accuracy (%):
 
 **Time:** 2.6 minutes for a 1-epoch test run and 97.7 minutes for the 10-run experiment (about 10 minutes per run).
 
-## Preliminary 5-run experiment
-
-An earlier 5-run experiment gave 88.0% accuracy (original) and 80.0% (adversarial A). Its files are in this folder with `5runs` and `iter5` in their names. It is kept as a record, but the 10-run experiment is the one reported above.
-
 ## Comparison with the paper
 
 Our means are 0.9 points below the paper on the original test set (87.6% vs 88.4%) and 1.1 points below on adversarial set A (80.0% vs 81.1%). The pattern matches the paper: accuracy drops under the style attack by 7.6 points in our runs and 7.3 points in the authors' logs.
@@ -69,7 +65,6 @@ We therefore regard the reproduction as successful for SheepDog itself: our aver
 
 ## Observations
 
-- Results were not exactly repeatable across experiments, even with the same random seeds: the first five runs of the 10-run experiment differ from the earlier 5-run experiment (for example, original-set accuracy of 86.7 / 83.3 / 87.8 / 85.6 / 88.9 compared with 88.9 / 87.8 / 86.7 / 87.8 / 88.9). GPU operations may be one reason, but the cause is not confirmed.
 - Original-set accuracy varied between **83.3% and 92.2%** across the 10 runs (adversarial set A: 74.4% to 83.3%). Average results are therefore more reliable than a single run.
 - RoBERTa-base reported that its pooler layer was newly initialized because it was missing from the checkpoint.
 - Possible code issue: the second reframed text (`attention_mask_aug2`) uses the first reframing's attention mask. We kept the original code and did not test a fix.
@@ -80,10 +75,9 @@ We therefore regard the reproduction as successful for SheepDog itself: our aver
 
 ## Files in this folder
 
-- `log_politifact_sheepdog.iter10`: results of the 10-run experiment (per-run and average scores)
-- `run_politifact_10runs.txt`: console output of the 10-run experiment
-- `log_politifact_sheepdog.iter5`, `run_politifact_5runs.txt`: the preliminary 5-run experiment
-- `log_politifact_sheepdog_test.iter1`, `test_run.txt`: the 1-epoch quick test (not a result)
-- `results_table.csv`: comparison table
-- `env_info.txt`, `changes_log.txt`, `run_times.txt`: environment, code changes and timing
+- `results_pack/log_politifact_sheepdog.iter10`: results of the 10-run experiment (per-run and average scores)
+- `results_pack/run_politifact_10runs.txt`: console output of the 10-run experiment
+- `results_pack/log_politifact_sheepdog_test.iter1`, `results_pack/test_run.txt`: the 1-epoch quick test (not a result)
+- `results_pack/results_table.csv`: comparison table
+- `results_pack/env_info.txt`, `results_pack/changes_log.txt`, `results_pack/run_times.txt`: environment, code changes and timing
 - `SheepDog_reproduction.ipynb`: the Colab notebook used
