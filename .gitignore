@@ -224,3 +224,5 @@ __marimo__/
 checkpoints/
 *.m
 .DS_Store
+
+papers_pdf/
