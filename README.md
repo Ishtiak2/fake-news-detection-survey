@@ -5,6 +5,9 @@ Team: Ishtiak Rahman and Omor Sultan.
 
 ## What is in this repository
 
+- `papers/`: the annotated paper list (29 papers), with the taxonomy, comparison, datasets, research gaps and reproduction results.
+- `taxonomy/`: the taxonomy diagram, as PNG and SVG.
+- `slides/`: the presentation slides, with speaker notes.
 - `reproduction/`: our reproductions of published papers, each in its own folder with a notebook, logs, results and a `NOTES.md`.
 
 ## Reproductions
