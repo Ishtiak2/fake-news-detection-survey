@@ -29,7 +29,7 @@ The authors' README lists Python 3.7, torch 1.8.0, transformers 4.13.0 and an RT
 
 ## Code changes (for the run reported here)
 
-1. Imported `AdamW` from `torch.optim`, because the installed transformers no longer provides it. **This changed two settings:** the authors' `transformers` 4.13.0 `AdamW` defaults to `eps=1e-6`, `weight_decay=0.0`; `torch.optim.AdamW` defaults to `eps=1e-8`, `weight_decay=0.01`. The results below use the torch defaults. The notebook now restores the original values, but that version has not been run yet.
+1. Imported `AdamW` from `torch.optim`, because the installed transformers no longer provides it. **This changed two settings:** the authors' `transformers` 4.13.0 `AdamW` defaults to `eps=1e-6`, `weight_decay=0.0`; `torch.optim.AdamW` defaults to `eps=1e-8`, `weight_decay=0.01`. The results below use the torch defaults, and so does the notebook. A run with the original values has not been done.
 2. Replaced one `tokenizer.encode_plus(...)` call with `tokenizer(...)`.
 3. Replaced one `pad_to_max_length=True` with `padding="max_length"`.
 4. Device is chosen automatically (GPU if present). No effect on this run, which used a GPU.
@@ -88,7 +88,7 @@ The graph step raises mean accuracy in all four settings, which supports the pap
 
 ## Observations from reading the code and data
 
-- The paper's implementation details say 3 epochs for n = 64 and 128, but `run.sh` uses 5 for those and 3 for 16 and 32. We followed `run.sh`.
+- The paper and `run.sh` agree on the number of epochs: 3 for n = 16 and 32, 5 for n = 64 and 128. We used the same.
 - `BERTPrompt.forward` passes no attention mask, so BERT also attends to padding tokens. We kept the original code.
 - At n = 128, 9 training articles also appear word for word in the test set (8 of the 354 test rows, same labels). We did not measure the effect.
 - Random seeds are set once at the start of the script, not before each run.
@@ -96,7 +96,7 @@ The graph step raises mean accuracy in all four settings, which supports the pap
 
 ## Files in this folder
 
-- `PromptAndAlign_reproduction.ipynb`: the Colab notebook (includes the optimizer fix made after this run)
+- `PromptAndAlign_reproduction.ipynb`: the Colab notebook used for this run (saved without cell outputs; the outputs are in `results_pack/`)
 - `analysis.py`: derives the SE and graph-effect tables from the logs
 - `results_pack/log_...iter20`: per-run and average scores for each setting
 - `results_pack/run_..._20runs.txt`: console output of each setting

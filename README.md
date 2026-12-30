@@ -15,7 +15,7 @@ Team: Ishtiak Rahman and Omor Sultan.
 | Paper | Status | Notes |
 |---|---|---|
 | SheepDog (Wu, Guo, Hooi, KDD 2024): robust fake news detection against LLM-empowered style attacks | Done: PolitiFact, 10 runs; accuracy 87.6% (original) and 80.0% (adversarial A) vs the paper's 88.4% and 81.1% | [`reproduction/sheepdog/NOTES.md`](reproduction/sheepdog/NOTES.md) |
-| Second reproduction | In progress | |
+| Prompt-and-Align (Wu et al., CIKM 2023): few-shot fake news detection with prompting and a news graph | Done: PolitiFact, 20 runs per setting; accuracy 79.8 / 82.3 / 87.3 / 89.1% with 16 / 32 / 64 / 128 training articles vs the paper's 85.3 / 83.7 / 86.8 / 89.5% | [`reproduction/prompt and align/NOTES.md`](reproduction/prompt%20and%20align/NOTES.md) |
 
 ## How the reproductions are run
 
