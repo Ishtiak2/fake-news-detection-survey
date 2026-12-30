@@ -1,0 +1,5 @@
+Dataset,Training articles,Runs,Paper acc %,Our acc %,Paper F1 %,Our F1 %,Acc gap,Paper SD,Our SD,Paper SE,Our SE
+politifact,16,20,85.3,79.8,85.3,78.9,-5.5,1.1,6.3,0.23,1.41
+politifact,32,20,83.7,82.3,83.3,81.1,-1.5,6.0,9.5,1.35,2.12
+politifact,64,20,86.8,87.3,86.7,87.2,0.5,3.3,3.0,0.73,0.68
+politifact,128,20,89.5,89.1,89.4,89.1,-0.3,2.0,1.4,0.45,0.31
