@@ -1,0 +1,5 @@
+quick test (politifact, 16 samples, 1 run, 1 epoch): 1.2 min
+full run (politifact, 16 samples, 3 epochs, 20 runs): 16.6 min
+full run (politifact, 32 samples, 3 epochs, 20 runs): 18.4 min
+full run (politifact, 64 samples, 5 epochs, 20 runs): 36.7 min
+full run (politifact, 128 samples, 5 epochs, 20 runs): 48.9 min

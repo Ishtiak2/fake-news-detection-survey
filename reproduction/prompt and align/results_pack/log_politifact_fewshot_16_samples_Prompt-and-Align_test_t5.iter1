@@ -1,0 +1,6 @@
+Prompt template: [MASK]: <text>
+Label words: news, rumor
+All acc.s:[0.5028248587570622]
+Average acc.: 0.5028248587570622 
+Average Prec / Rec / F1 (macro): 0.7507082152974505, 0.5028248587570622, 0.3395802416790333 
+

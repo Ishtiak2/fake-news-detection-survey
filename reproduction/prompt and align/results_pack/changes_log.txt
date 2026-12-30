@@ -1,0 +1,4 @@
+Imported AdamW from torch.optim, because the installed transformers no longer provides it.
+Replaced 1 tokenizer.encode_plus(...) call(s) with tokenizer(...), because the installed transformers removed encode_plus.
+Replaced 1 pad_to_max_length=True argument(s) with padding="max_length" (removed in the installed transformers).
+Device is chosen automatically (GPU if present, otherwise CPU); the authors' line required a GPU.
